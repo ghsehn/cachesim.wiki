@@ -1,0 +1,3 @@
+1. implementar políticas de substituição (contador, LFU, LRU)
+2. relatório
+3. testes unitários - se der tempo :P
